@@ -1,0 +1,217 @@
+import Nav from "./components/Nav";
+import TimelineItem from "./components/TimelineItem";
+
+const competencies = [
+  {
+    title: "Strategy & positioning",
+    detail:
+      "Category creation, product positioning, and ICP-driven research for complex, technical B2B solutions.",
+  },
+  {
+    title: "Go-to-market & demand gen",
+    detail:
+      "Launch planning, full-funnel pipeline programs — SEO, AEO, performance, ABM-style outbound — and sales enablement.",
+  },
+  {
+    title: "Brand & content",
+    detail:
+      "Brand identity ownership, thought-leadership platforms, PR, analyst and media relations, integrated campaigns.",
+  },
+  {
+    title: "Growth & performance",
+    detail:
+      "Data-driven campaign management, pipeline contribution, agency management, continuous channel optimization.",
+  },
+  {
+    title: "Team & stakeholder leadership",
+    detail:
+      "Building marketing functions from scratch, cross-functional alignment with Product, Sales, and Customer Success.",
+  },
+];
+
+export default function Home() {
+  return (
+    <>
+      <Nav />
+      <main id="top" className="flex-1">
+        {/* Hero */}
+        <section className="mx-auto max-w-5xl px-6 pb-24 pt-20 md:pt-32">
+          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
+            Head of Marketing — Quantum Technology
+          </p>
+          <h1 className="mt-6 max-w-3xl font-display text-4xl leading-[1.15] text-text-primary md:text-6xl">
+            I build the language markets use{" "}
+            <em className="text-accent-amber not-italic font-display italic">
+              before they know they need it.
+            </em>
+          </h1>
+          <p className="mt-8 max-w-xl font-body text-base leading-relaxed text-text-muted md:text-lg">
+            20+ years building brand, demand generation, and go-to-market
+            engines — from category leaders like HSBC and Airtel to
+            disruptive, high-growth technology companies. Currently defining
+            the category for quantum technology, for buyers who evaluate
+            everything on ROI and very little on hype.
+          </p>
+          <div className="mt-10 flex flex-wrap items-center gap-4">
+            <a
+              href="#contact"
+              className="rounded-sm bg-accent-blue px-5 py-3 font-mono text-xs uppercase tracking-widest text-bg transition-opacity hover:opacity-90"
+            >
+              Get in touch
+            </a>
+            <a
+              href="#record"
+              className="font-mono text-xs uppercase tracking-widest text-text-muted transition-colors hover:text-text-primary"
+            >
+              See the track record ↓
+            </a>
+          </div>
+        </section>
+
+        {/* Now — BQP Tech */}
+        <section id="now" className="border-t border-surface-line bg-surface">
+          <div className="mx-auto max-w-5xl px-6 py-20">
+            <p className="font-mono text-xs uppercase tracking-widest text-accent-amber">
+              Now
+            </p>
+            <h2 className="mt-4 max-w-2xl font-display text-3xl text-text-primary md:text-4xl">
+              Building a category that barely exists yet.
+            </h2>
+            <p className="mt-6 max-w-2xl font-body leading-relaxed text-text-muted">
+              At BQP Tech, I own marketing strategy end-to-end for a
+              deep-tech product — defining category positioning and narrative
+              to establish Quantum Tech as a recognized category among
+              technical and enterprise buyers. That means designing GTM plans
+              for product releases, translating technical capability into
+              commercial, buyer-ready messaging, and building scalable
+              inbound and outbound demand engines using SEO, AEO
+              (answer-engine optimization), performance marketing, and PR.
+              Community seeding and thought leadership do the rest — earning
+              trust with an audience that evaluates cutting-edge innovation
+              for a living.
+            </p>
+          </div>
+        </section>
+
+        {/* Track record */}
+        <section id="record" className="mx-auto max-w-5xl px-6 py-20">
+          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
+            Track record
+          </p>
+          <h2 className="mt-4 max-w-2xl font-display text-3xl text-text-primary md:text-4xl">
+            Two decades, four industries, one throughline.
+          </h2>
+          <p className="mt-6 max-w-2xl font-body leading-relaxed text-text-muted">
+            Media, banking, telecom, deep-tech — different products, same
+            job: take something complicated and give it a narrative a market
+            can act on.
+          </p>
+
+          <div className="mt-12">
+            <TimelineItem
+              role="Brand Head"
+              org="The Economic Times (Times Group)"
+              dates="2012 – 2019"
+              description="Owned brand strategy and P&L, driving advertising revenue through strategic positioning and thought-leadership platforms across ET sub-brands in print, OOH, and digital. Directed integrated campaigns and ran joint GTMs with media and PR agencies to generate MQLs/SQLs from B2B scale-up and startup advertisers — the full-funnel muscle now applied to enterprise demand generation."
+            />
+            <TimelineItem
+              role="VP & Marketing Head, Commercial Banking"
+              org="HSBC"
+              dates="2007 – 2012"
+              description="Brand and marketing custodian for the commercial banking business — sponsorships, ATL/PR media, direct campaigns, and brand-health research. Built thought-leadership platforms and led product launch, migration, and cross-sell campaigns across a large enterprise base, plus sales pipeline automation — an early version of the marketing-to-revenue alignment central to B2B growth today."
+            />
+            <TimelineItem
+              role="Product Lead, SMB Category"
+              org="Airtel Enterprise Services"
+              dates="2004 – 2006"
+              description="Built a channel partner ecosystem to serve the mid-market and small enterprise segment through solutioning, sales enablement, and incentive and training programs."
+            />
+            <TimelineItem
+              role="Earlier roles"
+              org="HCL · Samsung · Xerox · HFCL"
+              dates="1996 – 2004"
+              description="Assistant Manager (HCL Infosystems), Sr. Executive (Samsung Electronics), Deputy Manager (Xerox Ltd), Graduate Engineer Trainee (HFCL) — the operational and engineering foundation everything after was built on."
+            />
+          </div>
+        </section>
+
+        {/* Founder venture */}
+        <section
+          id="venture"
+          className="border-t border-surface-line bg-surface"
+        >
+          <div className="mx-auto max-w-5xl px-6 py-20">
+            <p className="font-mono text-xs uppercase tracking-widest text-accent-amber">
+              Founder, Connect the Dots
+            </p>
+            <h2 className="mt-4 max-w-2xl font-display text-3xl text-text-primary md:text-4xl">
+              Helping startups go from 0 to 1. Since 2019.
+            </h2>
+            <p className="mt-6 max-w-2xl font-body leading-relaxed text-text-muted">
+              A venture working with startups and accelerator portfolio
+              companies on positioning, branding, and go-to-market — the
+              earliest, hardest stretch of a company&apos;s story, where the
+              right narrative decides whether the rest of it gets a chance to
+              work.
+            </p>
+          </div>
+        </section>
+
+        {/* Core competencies */}
+        <section className="mx-auto max-w-5xl px-6 py-20">
+          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
+            Core competencies
+          </p>
+          <div className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-sm bg-surface-line sm:grid-cols-2">
+            {competencies.map((c) => (
+              <div key={c.title} className="bg-bg p-6">
+                <h3 className="font-display text-lg text-text-primary">
+                  {c.title}
+                </h3>
+                <p className="mt-2 font-body text-sm leading-relaxed text-text-muted">
+                  {c.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Contact */}
+        <section
+          id="contact"
+          className="border-t border-surface-line bg-surface"
+        >
+          <div className="mx-auto max-w-5xl px-6 py-24">
+            <p className="font-mono text-xs uppercase tracking-widest text-accent-amber">
+              Contact
+            </p>
+            <h2 className="mt-4 max-w-xl font-display text-3xl text-text-primary md:text-4xl">
+              Building something that needs a category of its own?
+            </h2>
+            <div className="mt-8 flex flex-wrap gap-6 font-mono text-sm">
+              <a
+                href="mailto:vjvshwnthn@gmail.com"
+                className="text-accent-blue underline underline-offset-4 transition-opacity hover:opacity-80"
+              >
+                vjvshwnthn@gmail.com
+              </a>
+              <a
+                href="https://www.linkedin.com/in/vijayvishwanathan/"
+                target="_blank"
+                rel="noreferrer"
+                className="text-text-muted underline underline-offset-4 transition-colors hover:text-text-primary"
+              >
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer className="border-t border-surface-line px-6 py-8">
+        <p className="mx-auto max-w-5xl font-mono text-xs text-text-muted">
+          Vijay Vishwanathan · Chennai, India
+        </p>
+      </footer>
+    </>
+  );
+}
