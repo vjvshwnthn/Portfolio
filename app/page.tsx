@@ -1,7 +1,35 @@
-import { Target, Rocket, Megaphone, TrendingUp, Users } from "lucide-react";
+import { Target, Rocket, Megaphone, TrendingUp, Users, Compass } from "lucide-react";
 import Nav from "./components/Nav";
 import TimelineItem from "./components/TimelineItem";
 import CompetencyCard from "./components/CompetencyCard";
+import ProcessStepCard from "./components/ProcessStepCard";
+
+const processSteps = [
+  {
+    icon: Target,
+    step: 1,
+    title: "Align",
+    subtitle: "With your business",
+    description:
+      "We start with an in-depth working session on your business model, product, and goals — especially the technical parts a generalist marketer would gloss over. This grounds everything that follows in how your buyer actually evaluates you.",
+  },
+  {
+    icon: Compass,
+    step: 2,
+    title: "Position",
+    subtitle: "Your category narrative",
+    description:
+      "We turn complexity into a category — positioning, messaging, and ICP work that gives technical buyers language they can repeat internally when they champion you.",
+  },
+  {
+    icon: Rocket,
+    step: 3,
+    title: "Execute",
+    subtitle: "The go-to-market engine",
+    description:
+      "From there we build and run the engine — demand generation, brand, sales enablement — so the narrative turns into pipeline, not just applause.",
+  },
+];
 
 const competencies = [
   {
@@ -102,8 +130,31 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Fractional CMO services */}
+        <section id="work-with-me" className="mx-auto max-w-5xl px-6 py-24">
+          <p className="text-center font-display text-xs font-bold uppercase tracking-widest text-accent">
+            Fractional CMO Services
+          </p>
+          <h2 className="mx-auto mt-4 max-w-3xl text-center font-display text-4xl font-extrabold leading-tight text-text-primary md:text-5xl">
+            How I Help You Build the Category
+          </h2>
+          <p className="mx-auto mt-6 max-w-2xl text-center font-body leading-relaxed text-text-muted">
+            Early-stage and scale-up companies often have the product but not
+            the language to sell it. Through Connect the Dots, I work as a
+            fractional CMO for technical, B2B, and deep-tech teams —
+            embedding just long enough to align the story, build the
+            go-to-market engine, and hand off a marketing function that runs
+            without me.
+          </p>
+          <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-3">
+            {processSteps.map((s) => (
+              <ProcessStepCard key={s.step} {...s} />
+            ))}
+          </div>
+        </section>
+
         {/* Track record */}
-        <section id="record" className="mx-auto max-w-5xl px-6 py-20">
+        <section id="record" className="border-t border-surface-line mx-auto max-w-5xl px-6 py-20">
           <p className="font-display text-xs font-bold uppercase tracking-widest text-accent">
             Track record
           </p>

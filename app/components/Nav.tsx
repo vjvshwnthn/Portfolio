@@ -9,6 +9,12 @@ export default function Nav() {
           <a href="#now" className="transition-colors hover:text-white">
             Now
           </a>
+          <a
+            href="#work-with-me"
+            className="transition-colors hover:text-white"
+          >
+            Work with me
+          </a>
           <a href="#record" className="transition-colors hover:text-white">
             Track record
           </a>
