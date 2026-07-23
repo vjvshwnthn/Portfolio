@@ -2,30 +2,36 @@
 
 :root {
   /* Surfaces */
-  --bg: #0B0D10;
-  --surface: #14171C;
-  --surface-line: #24282F;
+  --bg: #ECEBF2;
+  --nav: #21243B;
+  --surface: #FFFFFF;
+  --surface-line: #DAD9E4;
 
   /* Text */
-  --text-primary: #E9EAEC;
-  --text-muted: #8B92A0;
+  --text-primary: #1C1E2E;
+  --text-muted: #5B5D72;
+  --text-on-nav: #C9CBDA;
 
-  /* Dual accent: qubit states — cool blue (0) / warm amber (1) */
-  --accent-blue: #5B8DEF;
-  --accent-amber: #FFB84D;
+  /* Accent */
+  --accent: #B3495A;
+  --accent-soft: #B3495A1A;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
 }
 
 @theme inline {
   --color-bg: var(--bg);
+  --color-nav: var(--nav);
   --color-surface: var(--surface);
   --color-surface-line: var(--surface-line);
   --color-text-primary: var(--text-primary);
   --color-text-muted: var(--text-muted);
-  --color-accent-blue: var(--accent-blue);
-  --color-accent-amber: var(--accent-amber);
-  --font-display: "Fraunces", serif;
-  --font-body: "Inter", sans-serif;
-  --font-mono: "IBM Plex Mono", monospace;
+  --color-text-on-nav: var(--text-on-nav);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
 }
 
 html {
@@ -53,22 +59,7 @@ body {
 /* Visible keyboard focus, everywhere */
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid var(--accent-blue);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 2px;
-}
-
-/* Qubit dot — cycles state on hover */
-.qubit-dot {
-  position: relative;
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  background: var(--accent-blue);
-  transition: background 400ms ease;
-}
-
-.qubit-row:hover .qubit-dot {
-  background: var(--accent-amber);
 }

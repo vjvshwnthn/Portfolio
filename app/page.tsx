@@ -1,29 +1,41 @@
+import { Target, Rocket, Megaphone, TrendingUp, Users } from "lucide-react";
 import Nav from "./components/Nav";
 import TimelineItem from "./components/TimelineItem";
+import CompetencyCard from "./components/CompetencyCard";
 
 const competencies = [
   {
-    title: "Strategy & positioning",
+    icon: Target,
+    eyebrow: "Strategy & positioning",
+    title: "We Turn Complexity Into a Category",
     detail:
       "Category creation, product positioning, and ICP-driven research for complex, technical B2B solutions.",
   },
   {
-    title: "Go-to-market & demand gen",
+    icon: Rocket,
+    eyebrow: "Go-to-market & demand gen",
+    title: "We Build the Full-Funnel Engine",
     detail:
       "Launch planning, full-funnel pipeline programs — SEO, AEO, performance, ABM-style outbound — and sales enablement.",
   },
   {
-    title: "Brand & content",
+    icon: Megaphone,
+    eyebrow: "Brand & content",
+    title: "We Earn the Trust That Sells",
     detail:
       "Brand identity ownership, thought-leadership platforms, PR, analyst and media relations, integrated campaigns.",
   },
   {
-    title: "Growth & performance",
+    icon: TrendingUp,
+    eyebrow: "Growth & performance",
+    title: "We Make the Pipeline Compound",
     detail:
       "Data-driven campaign management, pipeline contribution, agency management, continuous channel optimization.",
   },
   {
-    title: "Team & stakeholder leadership",
+    icon: Users,
+    eyebrow: "Team & stakeholder leadership",
+    title: "We Build Functions, Not Just Campaigns",
     detail:
       "Building marketing functions from scratch, cross-functional alignment with Product, Sales, and Customer Success.",
   },
@@ -35,35 +47,32 @@ export default function Home() {
       <Nav />
       <main id="top" className="flex-1">
         {/* Hero */}
-        <section className="mx-auto max-w-5xl px-6 pb-24 pt-20 md:pt-32">
-          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
+        <section className="mx-auto max-w-4xl px-6 pb-24 pt-20 text-center md:pt-28">
+          <p className="font-display text-xs font-bold uppercase tracking-widest text-text-muted">
             Head of Marketing — Quantum Technology
           </p>
-          <h1 className="mt-6 max-w-3xl font-display text-4xl leading-[1.15] text-text-primary md:text-6xl">
+          <h1 className="mx-auto mt-6 max-w-3xl font-display text-4xl font-bold leading-[1.2] text-text-primary md:text-5xl">
             I build the language markets use{" "}
-            <em className="text-accent-amber not-italic font-display italic">
+            <em className="font-display italic text-accent">
               before they know they need it.
             </em>
           </h1>
-          <p className="mt-8 max-w-xl font-body text-base leading-relaxed text-text-muted md:text-lg">
-            20+ years building brand, demand generation, and go-to-market
-            engines — from category leaders like HSBC and Airtel to
-            disruptive, high-growth technology companies. Currently defining
-            the category for quantum technology, for buyers who evaluate
-            everything on ROI and very little on hype.
+          <p className="mx-auto mt-8 max-w-xl font-body text-base leading-relaxed text-text-muted md:text-lg">
+            <span className="font-semibold text-text-primary">
+              20+ years building brand, demand generation, and go-to-market
+              engines
+            </span>{" "}
+            — from category leaders like HSBC and Airtel to disruptive,
+            high-growth technology companies. Currently defining the category
+            for quantum technology, for buyers who evaluate everything on ROI
+            and very little on hype.
           </p>
-          <div className="mt-10 flex flex-wrap items-center gap-4">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <a
               href="#contact"
-              className="rounded-sm bg-accent-blue px-5 py-3 font-mono text-xs uppercase tracking-widest text-bg transition-opacity hover:opacity-90"
+              className="rounded-lg bg-accent px-7 py-4 font-display text-sm font-bold text-white shadow-lg shadow-accent-soft transition-opacity hover:opacity-90"
             >
-              Get in touch
-            </a>
-            <a
-              href="#record"
-              className="font-mono text-xs uppercase tracking-widest text-text-muted transition-colors hover:text-text-primary"
-            >
-              See the track record ↓
+              Let&apos;s Talk About Your Category
             </a>
           </div>
         </section>
@@ -71,10 +80,10 @@ export default function Home() {
         {/* Now — BQP Tech */}
         <section id="now" className="border-t border-surface-line bg-surface">
           <div className="mx-auto max-w-5xl px-6 py-20">
-            <p className="font-mono text-xs uppercase tracking-widest text-accent-amber">
+            <p className="font-display text-xs font-bold uppercase tracking-widest text-accent">
               Now
             </p>
-            <h2 className="mt-4 max-w-2xl font-display text-3xl text-text-primary md:text-4xl">
+            <h2 className="mt-4 max-w-2xl font-display text-3xl font-bold text-text-primary md:text-4xl">
               Building a category that barely exists yet.
             </h2>
             <p className="mt-6 max-w-2xl font-body leading-relaxed text-text-muted">
@@ -95,10 +104,10 @@ export default function Home() {
 
         {/* Track record */}
         <section id="record" className="mx-auto max-w-5xl px-6 py-20">
-          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
+          <p className="font-display text-xs font-bold uppercase tracking-widest text-accent">
             Track record
           </p>
-          <h2 className="mt-4 max-w-2xl font-display text-3xl text-text-primary md:text-4xl">
+          <h2 className="mt-4 max-w-2xl font-display text-3xl font-bold text-text-primary md:text-4xl">
             Two decades, four industries, one throughline.
           </h2>
           <p className="mt-6 max-w-2xl font-body leading-relaxed text-text-muted">
@@ -141,10 +150,10 @@ export default function Home() {
           className="border-t border-surface-line bg-surface"
         >
           <div className="mx-auto max-w-5xl px-6 py-20">
-            <p className="font-mono text-xs uppercase tracking-widest text-accent-amber">
+            <p className="font-display text-xs font-bold uppercase tracking-widest text-accent">
               Founder, Connect the Dots
             </p>
-            <h2 className="mt-4 max-w-2xl font-display text-3xl text-text-primary md:text-4xl">
+            <h2 className="mt-4 max-w-2xl font-display text-3xl font-bold text-text-primary md:text-4xl">
               Helping startups go from 0 to 1. Since 2019.
             </h2>
             <p className="mt-6 max-w-2xl font-body leading-relaxed text-text-muted">
@@ -163,95 +172,88 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Recognition & credentials */}
-        <section className="mx-auto max-w-5xl px-6 py-20">
-          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
-            Recognition & credentials
-          </p>
-          <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
-            <div>
-              <p className="font-display text-lg text-text-primary">
-                Effie Award
-              </p>
-              <p className="font-mono text-xs text-text-muted">
-                Marketing effectiveness
-              </p>
-            </div>
-            <div>
-              <p className="font-display text-lg text-text-primary">
-                Google Ads · Google Display
-              </p>
-              <p className="font-mono text-xs text-text-muted">Google</p>
-            </div>
-            <div>
-              <p className="font-display text-lg text-text-primary">
-                Social Media Certification
-              </p>
-              <p className="font-mono text-xs text-text-muted">
-                HubSpot Academy
-              </p>
-            </div>
-            <div>
-              <p className="font-display text-lg text-text-primary">
-                Advanced SEO
-              </p>
-              <p className="font-mono text-xs text-text-muted">SEMrush</p>
-            </div>
-          </div>
-        </section>
-
         {/* Core competencies */}
         <section className="mx-auto max-w-5xl px-6 py-20">
-          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
-            Core competencies
+          <p className="font-display text-xs font-bold uppercase tracking-widest text-accent">
+            What I bring
           </p>
-          <div className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-sm bg-surface-line sm:grid-cols-2">
+          <h2 className="mt-4 max-w-2xl font-display text-3xl font-bold text-text-primary md:text-4xl">
+            Core competencies
+          </h2>
+          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {competencies.map((c) => (
-              <div key={c.title} className="bg-bg p-6">
-                <h3 className="font-display text-lg text-text-primary">
-                  {c.title}
-                </h3>
-                <p className="mt-2 font-body text-sm leading-relaxed text-text-muted">
-                  {c.detail}
-                </p>
-              </div>
+              <CompetencyCard key={c.title} {...c} />
             ))}
           </div>
         </section>
 
-        {/* Contact */}
-        <section
-          id="contact"
-          className="border-t border-surface-line bg-surface"
-        >
-          <div className="mx-auto max-w-5xl px-6 py-24">
-            <p className="font-mono text-xs uppercase tracking-widest text-accent-amber">
-              Contact
+        {/* Recognition & credentials */}
+        <section className="border-t border-surface-line bg-surface">
+          <div className="mx-auto max-w-5xl px-6 py-20">
+            <p className="font-display text-xs font-bold uppercase tracking-widest text-accent">
+              Recognition & credentials
             </p>
-            <h2 className="mt-4 max-w-xl font-display text-3xl text-text-primary md:text-4xl">
-              Building something that needs a category of its own?
-            </h2>
-            <div className="mt-8 flex flex-wrap gap-6 font-mono text-sm">
-              <a
-                href="mailto:vjvshwnthn@gmail.com"
-                className="text-accent-blue underline underline-offset-4 transition-opacity hover:opacity-80"
-              >
-                vjvshwnthn@gmail.com
-              </a>
-              <a
-                href="https://www.linkedin.com/in/vijayvishwanathan/"
-                target="_blank"
-                rel="noreferrer"
-                className="text-text-muted underline underline-offset-4 transition-colors hover:text-text-primary"
-              >
-                LinkedIn
-              </a>
+            <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
+              <div>
+                <p className="font-display text-lg font-bold text-text-primary">
+                  Effie Award
+                </p>
+                <p className="font-body text-xs text-text-muted">
+                  Marketing effectiveness
+                </p>
+              </div>
+              <div>
+                <p className="font-display text-lg font-bold text-text-primary">
+                  Google Ads · Google Display
+                </p>
+                <p className="font-body text-xs text-text-muted">Google</p>
+              </div>
+              <div>
+                <p className="font-display text-lg font-bold text-text-primary">
+                  Social Media Certification
+                </p>
+                <p className="font-body text-xs text-text-muted">
+                  HubSpot Academy
+                </p>
+              </div>
+              <div>
+                <p className="font-display text-lg font-bold text-text-primary">
+                  Advanced SEO
+                </p>
+                <p className="font-body text-xs text-text-muted">SEMrush</p>
+              </div>
             </div>
           </div>
         </section>
+
+        {/* Contact */}
+        <section id="contact" className="mx-auto max-w-5xl px-6 py-24">
+          <p className="font-display text-xs font-bold uppercase tracking-widest text-accent">
+            Contact
+          </p>
+          <h2 className="mt-4 max-w-xl font-display text-3xl font-bold text-text-primary md:text-4xl">
+            Building something that needs a category of its own?
+          </h2>
+          <div className="mt-8 flex flex-wrap gap-6 font-display text-sm font-semibold">
+            <a
+              href="mailto:vjvshwnthn@gmail.com"
+              className="text-accent underline underline-offset-4 transition-opacity hover:opacity-80"
+            >
+              vjvshwnthn@gmail.com
+            </a>
+            <a
+              href="https://www.linkedin.com/in/vijayvishwanathan/"
+              target="_blank"
+              rel="noreferrer"
+              className="text-text-muted underline underline-offset-4 transition-colors hover:text-text-primary"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </section>
       </main>
-      <footer className="border-t border-surface-line px-6 py-8">
-        <p className="mx-auto max-w-5xl font-mono text-xs text-text-muted">
+      <footer className="bg-nav px-6 py-8">
+        <p className="mx-auto max-w-5xl font-body text-xs text-text-on-nav">
           Vijay Vishwanathan · Chennai, India · Always up for a conversation
           on marketing, marathons, or calisthenics.
         </p>
