@@ -23,9 +23,9 @@
   --color-text-muted: var(--text-muted);
   --color-accent-blue: var(--accent-blue);
   --color-accent-amber: var(--accent-amber);
-  --font-display: var(--font-display);
-  --font-body: var(--font-body);
-  --font-mono: var(--font-mono);
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
 }
 
 html {

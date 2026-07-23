@@ -152,8 +152,51 @@ export default function Home() {
               companies on positioning, branding, and go-to-market — the
               earliest, hardest stretch of a company&apos;s story, where the
               right narrative decides whether the rest of it gets a chance to
-              work.
+              work. Engagements have ranged from hands-on growth consulting
+              for early-stage startups to a Director role at Samhita Social
+              Ventures, seeding a returnable-grant product for
+              bottom-of-pyramid wage workers into the CSR ecosystem — market
+              development, alliances, and lead generation for a category of
+              impact finance that needed the same category-building
+              playbook as any other.
             </p>
+          </div>
+        </section>
+
+        {/* Recognition & credentials */}
+        <section className="mx-auto max-w-5xl px-6 py-20">
+          <p className="font-mono text-xs uppercase tracking-widest text-accent-blue">
+            Recognition & credentials
+          </p>
+          <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
+            <div>
+              <p className="font-display text-lg text-text-primary">
+                Effie Award
+              </p>
+              <p className="font-mono text-xs text-text-muted">
+                Marketing effectiveness
+              </p>
+            </div>
+            <div>
+              <p className="font-display text-lg text-text-primary">
+                Google Ads · Google Display
+              </p>
+              <p className="font-mono text-xs text-text-muted">Google</p>
+            </div>
+            <div>
+              <p className="font-display text-lg text-text-primary">
+                Social Media Certification
+              </p>
+              <p className="font-mono text-xs text-text-muted">
+                HubSpot Academy
+              </p>
+            </div>
+            <div>
+              <p className="font-display text-lg text-text-primary">
+                Advanced SEO
+              </p>
+              <p className="font-mono text-xs text-text-muted">SEMrush</p>
+            </div>
           </div>
         </section>
 
@@ -209,7 +252,8 @@ export default function Home() {
       </main>
       <footer className="border-t border-surface-line px-6 py-8">
         <p className="mx-auto max-w-5xl font-mono text-xs text-text-muted">
-          Vijay Vishwanathan · Chennai, India
+          Vijay Vishwanathan · Chennai, India · Always up for a conversation
+          on marketing, marathons, or calisthenics.
         </p>
       </footer>
     </>
